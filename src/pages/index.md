@@ -9,8 +9,7 @@ hero:
   - type: hero-with-image
     hero_image: src/assets/images/hero-homepage.webp
     heading: Steadyfooted
-    subheading: <p>Taking it one step at a <a target="_blank"
-      href="https://google.com">time</a></p>
+    subheading: <p>Taking it one step at a time</p>
 blocks:
   - type: alt-content
     orientation: copy-left
@@ -28,18 +27,18 @@ blocks:
   - type: cards
     intro: <h2>My Work</h2><p>I've been a professional web developer since 2021,
       mostly specializing in WordPress sites for digital marketing agencies. I
-      started as a front-end dev, but have been learning a lot about databases,
+      started as a front-end dev, but have been learning more about databases,
       APIs, headless content management systems (CMS) and other back-end
       tools.</p>
     cards:
-      - image: src/assets/images/420x261.webp
+      - image: src/assets/images/devs-be-coding.webp
         heading: Projects I've built
-        content: <p>I've built numerous web dev projects over the years. Check them out
+        content: <p>I've built numerous web dev projects over the years. Check some of them out
           here.</p>
         url: /portfolio/
         link_text: Browse Portfolio
         new_tab: false
-      - image: src/assets/images/420x261.webp
+      - image: src/assets/images/pans-logos.webp
         heading: PANS Stack
         content: <p>I built this site with Pages CMS, Astro, Netlify, and SASS. It's a
           simple, yet powerful tech stack for building content-driven static
@@ -47,7 +46,7 @@ blocks:
         url: /pans-stack/
         link_text: Explore the PANS Stack
         new_tab: false
-      - image: src/assets/images/420x261.webp
+      - image: src/assets/images/typewriter.webp
         heading: Blog
         content: <p>I love reading, learning, and processing what I'm learning with
           others. In this blog I explore web development, Linux
