@@ -1,21 +1,30 @@
 ---
 title: Portfolio
 page_setup:
-  seo_description: Chris Fretz has built various websites, landing pages, and
-    other projects throughout his career. Check out his work!
+  seo_description: >-
+    Chris Fretz has built various websites, landing pages, and other projects
+    throughout his career. Check out his work!
 layout: ../layouts/BaseLayout.astro
 hero:
-  - type: hero-with-image
-    hero_image: src/assets/images/1920x500.webp
+  - hero_image: src/assets/images/1920x500.webp
     alt_text: "TODO: Replace with some inspiring coding image"
     heading: Portfolio
     subheading: <p></p>
+    type: hero-with-image
 blocks:
-  - type: cards
-    intro: <h2>Professional Websites</h2><p>Talk about professional work, add cards
+  - intro: >-
+      <h2>Professional Websites</h2><p>Talk about professional work, add cards
       for professional websites.</p>
-  - type: text-editor
-    content: <h2>PANS Stack for Building Static Websites</h2><p>While WordPress is
+    cards:
+      - image: src/assets/images/420x261.webp
+        heading: Earl Weaver
+        content: <p>Ajax sorting for projects page</p>
+        url: https://earlweaver.com/
+        link_text: Visit Earl Weaver
+        new_tab: true
+    type: cards
+  - content: >-
+      <h2>PANS Stack for Building Static Websites</h2><p>While WordPress is
       great for building dynamic websites that require a website database,
       multiple users, and custom content types (e.g. products, services,
       locations, etc.), it can be overkill for a lot of blogs or
@@ -26,4 +35,5 @@ blocks:
       CMS for editing content, Astro as the static site generator, Netlify for
       hosting, and Syntactically Awesome Style Sheets (SASS) as the CSS
       preprocessor.</p>
+    type: text-editor
 ---
