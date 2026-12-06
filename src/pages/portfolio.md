@@ -18,6 +18,7 @@ blocks:
     cards:
       - image: src/assets/images/420x261.webp
         heading: Earl Weaver
+        alt_text: "TODO: Replace with Earl Weaver imagery"
         content: <p>Ajax sorting for projects page</p>
         url: https://earlweaver.com/
         link_text: Visit Earl Weaver
