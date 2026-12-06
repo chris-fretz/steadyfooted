@@ -1,5 +1,6 @@
 ---
-import { renderMarkdown } from '../../utils/helpers.js';
+import { Image } from 'astro:assets';
+import { renderMarkdown, getImage } from '../../utils/helpers.js';
 interface Item {
     copy: string;
     circular: string;
@@ -20,13 +21,15 @@ const { block } = Astro.props;
 <div class={`alt-content-wrap ${block.orientation}`}>
     {block.sections.map((item) => {
         const copy = item.copy ? renderMarkdown(item.copy) : null;
+        const image = getImage(item.image);
         return (
             <section class="block alt-content">
                 <div class="wrap flex">
                     {copy && <div class="content" set:html={copy} />}
                     <div>
-                        <img class={item.circular ? "circular" : undefined}
-                            src={item.image} 
+                        <Image 
+                            class={item.circular ? "circular" : undefined}
+                            src={image} 
                             alt={item.alt_text}
                             width="520" 
                         />
