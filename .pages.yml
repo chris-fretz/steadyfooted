@@ -84,7 +84,8 @@ components:
         - name: alt_text
           label: Image Alt Text
           type: string
-          description: Add alt text for screen readers to describe the hero image.
+          required: true
+          description: Add alt text for screen readers to describe the image. Put "" if the image is purely decorative and doesn't need to be described.
 
   blog-setup:
     label: Blog Setup
@@ -127,7 +128,8 @@ components:
         - name: alt_text
           label: Image Alt Text
           type: string
-          description: Add alt text for screen readers to describe the image.
+          required: true
+          description: Add alt text for screen readers to describe the image. Put "" if the image is purely decorative and doesn't need to be described.
         - name: heading
           label: Heading
           type: string
@@ -186,10 +188,6 @@ components:
         label: Hero Image
         type: image
         required: true
-      - name: alt_text
-        label: Image Alt Text
-        type: string
-        description: Add alt text for screen readers to describe the hero image.
       - name: heading
         label: Heading (H1)
         type: text

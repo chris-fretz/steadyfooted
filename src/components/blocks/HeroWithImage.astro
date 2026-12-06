@@ -1,22 +1,17 @@
 ---
-import { renderMarkdown } from '../../utils/helpers.js';
+import { Image } from 'astro:assets';
+import { renderMarkdown, getImage } from '../../utils/helpers.js';
 
 interface Props {
     block: {
         hero_image: string;
-        alt_text?: string;
         heading?: string;
         subheading?: string;
     };
 }
 
 const { block } = Astro.props;
-const { Image } = await import('astro:assets');
-const images = import.meta.glob<{ default: ImageMetadata }>(
-    '/src/assets/images/*.{jpeg,jpg,png,webp,avif}'
-);
-const imagePath = `/${block.hero_image}`;
-const heroImage = images[imagePath] ? (await images[imagePath]()).default : null;
+const heroImage = getImage(block.hero_image);
 const subheading = block.subheading ? renderMarkdown(block.subheading) : null;
 ---
 

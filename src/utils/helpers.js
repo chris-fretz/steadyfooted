@@ -11,3 +11,18 @@ export function renderMarkdown(content) {
         },
     });
 }
+
+const images = import.meta.glob(
+    '/src/assets/images/*.{jpeg,jpg,png,webp,avif}',
+    { eager: true }
+);
+
+export function getImage(path) {
+    if (!path) return null;
+    const image = images[`/${path}`]?.default;
+    if (!image) {
+        console.warn(`getImage: no image found for "${path}"`);
+        return null;
+    }
+    return image;
+}
