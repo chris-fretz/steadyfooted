@@ -17,10 +17,14 @@
         padding: 50px 20px;
         width: 100%;
         max-width: 800px;
-        * {
-            font-family: $heading-font;
+        h1, .mx-800 * {
             color: $white;
-            font-weight: 700;
+        }
+        .mx-800 * {
+            font-family: $body-font;
+            font-size: to-rem(21);
+            color: $white;
+            font-weight: 600;
         }
     }
 }

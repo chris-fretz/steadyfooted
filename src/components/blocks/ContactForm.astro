@@ -10,27 +10,27 @@ const intro = block.intro ? renderMarkdown(block.intro) : null;
 
         <h2 class="text-center">{heading}</h2>
         {intro && <div class="intro wrap" set:html={intro} />}
-        <form action="" method="POST" class="flex flex-wrap form">
+        <form action="" method="POST" netlify class="flex flex-wrap form">
             <div class="form-row">
                 <div class="form-item">
                     <label for="first-name">First Name</label>
-                    <input class="rounded" type="text" id="first-name" name="first-name">
+                    <input class="rounded-subtle" type="text" id="first-name" name="first-name">
                 </div>
                 <div class="form-item">
                     <label for="last-name">Last Name</label>
-                    <input class="rounded" type="text" id="last-name" name="last-name">
+                    <input class="rounded-subtle" type="text" id="last-name" name="last-name">
                 </div>
             </div>
             <div class="form-row">
                 <div class="form-item">
                     <label for="email">Email</label>
-                    <input class="rounded" type="email" id="email" name="email">
+                    <input class="rounded-subtle" type="email" id="email" name="email">
                 </div>
             </div>
             <div class="form-row">
                 <div class="form-item">
                     <label for="message">Message</label>
-                    <textarea class="rounded" id="message" name="message"></textarea>
+                    <textarea class="rounded-subtle" id="message" name="message"></textarea>
                 </div>
             </div>
             <button class="btn" type="submit">Send Your Message</button>

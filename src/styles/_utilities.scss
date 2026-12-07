@@ -82,6 +82,10 @@
 	border-radius: to-rem(16);
 	overflow: hidden;
 }
+.rounded-subtle {
+	border-radius: to-rem(6);
+	overflow: hidden;
+}
 .centered {
 	margin-left: auto;
 	margin-right: auto;
