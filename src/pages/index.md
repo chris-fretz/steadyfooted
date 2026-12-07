@@ -14,7 +14,7 @@ blocks:
   - orientation: copy-left
     sections:
       - copy: >-
-          <h2>Developer, Theologian, and Other Identities</h2><p>Hi, I'm Chris
+          <h2>Developer, Theologian, and Other Identities</h2><p>I'm Chris
           Fretz, a husband, father, web developer, fan of hardcore punk, and
           theologian and follower of Jesus. I made this website to show some of
           the websites and web dev projects I've worked on. It's also home to my
@@ -33,7 +33,7 @@ blocks:
       tools.</p>
     cards:
       - image: src/assets/images/devs-be-coding.webp
-        alt_text: Code stretches across the screen
+        alt_text: Code stretches across a monitor
         heading: Projects I've built
         content: >-
           <p>I've built numerous web dev projects over the years. Check some of
@@ -57,15 +57,14 @@ blocks:
         content: >-
           <p>I love reading, learning, and processing what I'm learning with
           others. In this blog I explore web development, Linux and other open
-          source projects, current events, politics, spirituality, and other
-          subjects</p>
+          source projects, current events, politics, spirituality, etc.</p>
         url: /blog/
         link_text: Read the Blog
         new_tab: false
     type: cards
-  - heading: Get in Touch (TODO - Rework content below)!
+  - heading: Get in Touch
     intro: >-
-      <p>Feel free to reach out if you'd like me to build a website or web app
+      <p>Fill out the form below if you'd like me to build a website or web app
       for you, if you'd like to invite me as a speaker on tech, religion, and/or
       current events, or if you'd like to collaborate in some other way.</p>
     type: contact-form
