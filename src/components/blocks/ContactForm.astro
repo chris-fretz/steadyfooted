@@ -10,7 +10,7 @@ const intro = block.intro ? renderMarkdown(block.intro) : null;
 
         <h2 class="text-center">{heading}</h2>
         {intro && <div class="intro wrap" set:html={intro} />}
-        <form action="" method="POST" netlify class="flex flex-wrap form">
+        <form name="contact" method="POST" data-netlify="true" class="flex flex-wrap form">
             <div class="form-row">
                 <div class="form-item">
                     <label for="first-name">First Name</label>
