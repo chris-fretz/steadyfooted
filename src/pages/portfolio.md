@@ -7,7 +7,6 @@ page_setup:
 layout: ../layouts/BaseLayout.astro
 hero:
   - hero_image: src/assets/images/1920x500.webp
-    alt_text: "TODO: Replace with some inspiring coding image"
     heading: Portfolio
     subheading: <p></p>
     type: hero-with-image
@@ -17,11 +16,32 @@ blocks:
       for professional websites.</p>
     cards:
       - image: src/assets/images/420x261.webp
-        heading: Earl Weaver
         alt_text: "TODO: Replace with Earl Weaver imagery"
+        heading: Earl Weaver
         content: <p>Ajax sorting for projects page</p>
         url: https://earlweaver.com/
         link_text: Visit Earl Weaver
+        new_tab: true
+      - image: src/assets/images/420x261.webp
+        alt_text: "TODO: Replace with client imagery"
+        heading: BR Transport
+        content: <p>Custom Tables for careers page, etc.</p>
+        url: https://brtransport.com/
+        link_text: Visit BR Transport
+        new_tab: true
+      - image: src/assets/images/420x261.webp
+        alt_text: "TODO: Replace with client imagery"
+        heading: Dutch Country Furniture
+        content: <p>Product gallery with synced thumbnails below</p>
+        url: https://www.dutchcountryfurniture.com/
+        link_text: Visit Dutch Country Furniture
+        new_tab: true
+      - image: src/assets/images/420x261.webp
+        alt_text: "TODO: Replace with client imagery"
+        heading: Rhoads Energy
+        content: <p>Clickable map module</p>
+        url: https://www.rhoadsenergy.com/
+        link_text: Rhoads Energy
         new_tab: true
     type: cards
   - content: >-
